@@ -16,7 +16,7 @@ data "aws_vpc" "default" {
 }
 
 module "demo_sg" {
-  source  = "app.terraform.io/<ORG>/sg-demo/aws"
+  source  = "app.terraform.io/HClTerraform/sg-demo/aws"
   version = "0.0.1"
 
   name        = "tfc-private-registry-demo-sg"
